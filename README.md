@@ -1,7 +1,7 @@
 # Adding-Docker-to-a-Raspberry-PI
 A step by step guide to adding Docker to a Raspberry PI using the APT method instead of the Docker install script so you can see what is configured on each line.
 
-# The commands below follow Dockers instructions for installs on Debian based OS. This install will be done using the APT install so you can see what happen at each line VS the Docker install scrip that does the install and configuration from one line. Enter Commands in order and press enter after each line.
+The commands below follow Dockers instructions for installs on Debian based OS. This install will be done using the APT install so you can see what happen at each line VS the Docker install scrip that does the install and configuration from one line. Enter Commands in order and press enter after each line.
 
 Ensuring the latest version of CA' and curl are installed and setting up signing key so APT can verify packages come from Docker.
 
@@ -38,7 +38,7 @@ Checking the Docker Version
   1. docker --version
       - should be 27 or higher, 26 or lower is the Docker.io package from Raspberry PI OS.
   2. docker compose version
-      -
+     
 Setting Log Rotatation
  - limits container output logs to 10Mb so the Micro SD does not fill-up if you run it full time
 
